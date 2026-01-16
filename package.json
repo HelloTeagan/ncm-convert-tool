@@ -8,13 +8,18 @@
     "convert": "node convert.js"
   },
   "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "crypto-js": "^4.2.0",
+    "fluent-ffmpeg": "^2.1.2",
     "fs-extra": "^10.0.0",
-    "path": "^0.12.7",
-    "ffmpeg-static": "^4.4.0",
-    "fluent-ffmpeg": "^2.1.2"
+    "path": "^0.12.7"
   },
-  "devDependencies": {},
-  "keywords": ["ncm", "music", "conversion", "audio"],
+  "keywords": [
+    "ncm",
+    "music",
+    "conversion",
+    "audio"
+  ],
   "author": "NCM Converter",
   "license": "MIT"
 }
